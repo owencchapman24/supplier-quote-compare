@@ -1,6 +1,10 @@
 # Orderbook
 
-A local buyer workspace for comparing delivered cash totals across supplier quotes. Files are parsed in Edge. The loopback server serves static assets. Quote records, approvals, terms and demand are saved in the current browser profile for the current origin.
+A local buyer workspace for comparing delivered cash totals across supplier quotes. It imports quotes from CSV or Excel, buys in whole cases, adds each supplier's delivery charges and minimums, and finds the lowest-cash order, including orders split across suppliers. Results export to an auditable XLSX workbook.
+
+![Basket comparison for 1,200 cups and 1,000 lids: Supplier B alone at $141.00, against $171.00 split between Supplier A and Supplier B](evidence/edge-comparison.png)
+
+Files are parsed in Edge. The loopback server serves static assets. Quote records, approvals, terms and demand are saved in the current browser profile for the current origin.
 
 ## Launch on Windows
 
